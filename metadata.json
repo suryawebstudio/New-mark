@@ -1,0 +1,6 @@
+{
+  "name": "Aether",
+  "description": "Voice-controlled AI personal assistant with real-time speech, device automation, and Gemini multi-step task execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

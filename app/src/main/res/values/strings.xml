@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Aether</string>
+    <string name="accessibility_service_description">Allows Aether to read visible screen elements, tap controls, enter text, and navigate apps only when you ask it to execute a voice task.</string>
+    <string name="accessibility_service_label">Aether Screen Operator</string>
+    <string name="notification_listener_label">Aether Notification Reader</string>
+    <string name="voice_channel_name">Aether Voice Session</string>
+    <string name="voice_channel_description">Indicates when Aether is actively listening or executing a voice task.</string>
+    <string name="voice_notification_title">Aether is active</string>
+    <string name="voice_notification_text">Listening for voice commands. Tap Stop to end session.</string>
+    <string name="action_stop">Stop</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_settings">Settings</string>
+</resources>
